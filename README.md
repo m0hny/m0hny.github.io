@@ -1,1 +1,1 @@
-# m0hny.github.io
+A minimal personal website built with pure HTML, CSS, and JavaScript.
